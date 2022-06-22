@@ -12,12 +12,21 @@
 
 `docker start my_ubuntu` to restart a stopped container 
 
+[Documentation on docker run](https://docs.docker.com/engine/reference/commandline/run/)
+
 ##### See a list of containers 
 `docker ps -a` to see a list of current containers `-a` to show all including stopped containers. `-l` to show the last container
 
 ##### Remove a container
 `docker rm my_ubuntu`
 
+##### To create a container but not start it
+`docker create --name my_ubuntu ubuntu`
+
+[documentation on docker start](https://docs.docker.com/engine/reference/commandline/create/)
+
+##### To start a container that was created with the create command 
+`docker start -it my_ubuntu /bin/bash`
 
 ---
 #### Basic unix commands
