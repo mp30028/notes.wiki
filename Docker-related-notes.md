@@ -40,10 +40,15 @@ docker attach my_ubuntu
 ![running-detached-container](https://user-images.githubusercontent.com/78896340/175133649-05520512-f42a-460b-a4df-1bcbe27b5527.png)
 
 `docker logs hello_world` to see what is going on inside the container and 
+
 `docker logs -f hello_world` to tail the logs and 
+
 `docker logs --tail 1 hello_world` to tail  the last item 
+
 `docker logs --tail 1 -f hello_world` to tail the last item and follow from there
+
 `docker logs --tail 1 -f -t hello_world` to add a time stamp to the logs
+
 ---
 
 ##### To see the processes running inside the container 
