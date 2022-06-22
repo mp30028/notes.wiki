@@ -43,5 +43,13 @@ docker attach my_ubuntu
 `docker logs -f hello_world` to tail the logs and 
 `docker logs --tail 1 hello_world` to tail  the last item 
 `docker logs --tail 1 -f hello_world` to tail the last item and follow from there
+`docker logs --tail 1 -f -t hello_world` to add a time stamp to the logs
+---
+
+##### To see the processes running inside the container 
+`docker top hello_world`
+
+##### To see memory, CPU, I/O etc
+`docker stats hello_world` 
 
 
