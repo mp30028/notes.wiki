@@ -34,3 +34,9 @@ docker create -it --name my_ubuntu ubuntu /bin/bash
 docker start my_ubuntu
 docker attach my_ubuntu
 ```
+##### To run a container in detached mode
+`docker run --name hello_world -d ubuntu /bin/sh -c "while true; do echo hello world; sleep 1; done"`
+
+![running-detached-container](https://user-images.githubusercontent.com/78896340/175133649-05520512-f42a-460b-a4df-1bcbe27b5527.png)
+
+`docker logs hello_world` to see what is going on inside the container
