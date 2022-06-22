@@ -23,18 +23,14 @@
 ##### To create a container but not start it
 `docker create --name my_ubuntu ubuntu`
 
-[documentation on docker start](https://docs.docker.com/engine/reference/commandline/create/)
+[Documentation on docker start](https://docs.docker.com/engine/reference/commandline/create/)
 
 ##### To start a container that was created with the create command 
-`docker start -it my_ubuntu /bin/bash`
+`docker start my_ubuntu`
 
----
-#### Basic unix commands
-
-`hostname`
-
-`cat /etc/hosts`
-
-`ps -aux`
-
-`apt-get update; apt-get install vim`
+##### To create a container and attach to it afterwards
+```
+docker create -it --name my_ubuntu ubuntu /bin/bash
+docker start my_ubuntu
+docker attach my_ubuntu
+```
