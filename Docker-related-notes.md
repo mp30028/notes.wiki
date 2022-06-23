@@ -57,4 +57,31 @@ docker attach my_ubuntu
 ##### To see memory, CPU, I/O etc
 `docker stats hello_world` 
 
+---
+
+##### Running a process inside an already running container
+`docker exec -d hello_world rm /etc/new_hello_config` to silently run the `rm` command inside the running container hello_world
+
+`docker exec -it hello_world ls /etc` to interactively run the `ls` command inside the container
+
+A full end to end example can be seen in the screenshot where the following commands were executed
+
+```
+docker ps
+docker exec -it hello_world ls /etc
+docker exec -d hello_world rm /etc/new_hello_config
+docker exec -it hello_world ls /etc
+```
+
+![docker-exec](https://user-images.githubusercontent.com/78896340/175204353-52c98cc6-6e39-4ca7-afd5-16d377756158.png)
+
+
+---
+
+##### Start a new interactive shell inside a running container
+`docker exec -it hello_world /bin/bash`
+
+![docker-exec-interactive](https://user-images.githubusercontent.com/78896340/175206196-3aa1096f-b357-4268-9b37-3a2ea7f272ea.png)
+
+
 
