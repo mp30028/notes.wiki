@@ -111,6 +111,6 @@ docker exec -it hello_world ls /etc
 To inspect a particular attribute, use `--format '{{<attribute>}}'`. For example 
 `docker inspect -f '{{.NetworkSettings.IPAddress }}'` to query for the IP-Address of the container
 
-
-`docker inspect -f '{{.NetworkSettings.IPAddress }}' hello_world my_ubuntu`
+To inspect multiple attributes in several containers
+`docker inspect -f '{{.Name}} {{.State.Running}} {{.NetworkSettings.IPAddress}}' hello_world my_ubuntu`
 
