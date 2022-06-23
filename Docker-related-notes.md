@@ -105,3 +105,7 @@ docker exec -it hello_world ls /etc
 
 `--restart` option can also be set to `--restart=on-failure` or `--restart=on-failure:n` where `n` is the max number of restart attempts
 
+##### Inspecting a container
+`docker inspect hello_world`
+
+To inspect a particular attribute, use `--format '{{<attribute>}}'`. For example `docker inspect -f '{{.NetworkSettings.IPAddress }}'` to query for the IP-Address of the container
