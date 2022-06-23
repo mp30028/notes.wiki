@@ -86,3 +86,15 @@ docker exec -it hello_world ls /etc
 `exit` To exit the interactive shell
 
 ![docker-exec-exit](https://user-images.githubusercontent.com/78896340/175206805-7aa60f5e-431c-47bd-af8d-4d6b502b3cfd.png)
+
+---
+##### Stop or Kill a daemon container
+
+`docker stop hello_world`  sends a SIGTERM signal to the Docker container’s running process. 
+
+![docker-stop](https://user-images.githubusercontent.com/78896340/175207738-35d1870a-1d61-4329-91a5-7b340ce0d815.png)
+
+
+`docker kill hello_world` sends a SIGKILL signal to the container’s process.
+
+`docker ps -n x` where the `x` flag shows the last `x` containers running or stopped
