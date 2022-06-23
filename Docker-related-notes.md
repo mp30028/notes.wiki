@@ -101,4 +101,7 @@ docker exec -it hello_world ls /etc
 
 ---
 ##### Automatic container restarts
+`docker run -d --restart=always --name hello_world ubuntu /bin/sh -c "while true; do echo hello world; sleep 1; done"`
+
+`--restart` option can also be set to `--restart=on-failure` or `--restart=on-failure:n` where `n` is the max number of restart attempts
 
