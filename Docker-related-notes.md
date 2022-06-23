@@ -98,3 +98,7 @@ docker exec -it hello_world ls /etc
 `docker kill hello_world` sends a SIGKILL signal to the container’s process.
 
 `docker ps -n x` where the `x` flag shows the last `x` containers running or stopped
+
+---
+##### Automatic container restarts
+
