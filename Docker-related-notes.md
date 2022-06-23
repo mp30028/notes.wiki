@@ -83,5 +83,6 @@ docker exec -it hello_world ls /etc
 
 ![docker-exec-interactive](https://user-images.githubusercontent.com/78896340/175206196-3aa1096f-b357-4268-9b37-3a2ea7f272ea.png)
 
+`exit` To exit the interactive shell
 
-
+![docker-exec-exit](https://user-images.githubusercontent.com/78896340/175206805-7aa60f5e-431c-47bd-af8d-4d6b502b3cfd.png)
