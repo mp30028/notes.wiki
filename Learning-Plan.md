@@ -1,1 +1,1 @@
-<img src="https://github.com/mp30028/notes/blob/main/diagramming/learning_plan.drawio.svg" style="width:200px">
+![Learning Plan](https://github.com/mp30028/notes/blob/main/diagramming/learning_plan.drawio.svg)
