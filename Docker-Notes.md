@@ -16,7 +16,7 @@
 
 [To see memory, CPU, I/O etc](https://github.com/mp30028/notes/wiki/Docker-Basics#to-see-memory-cpu-io-etc)
 
-[Running a process inside an already running container](https://github.com/mp30028/notes/wiki/Docker-Basics#running-a-process-inside-an-already-running-container)
+[Running a process inside an already running container](https://github.com/mp30028/notes/wiki/Docker-Basics#Running-a-process-inside-an-already-running-container)
 
 [Start a new interactive shell inside a running container](https://github.com/mp30028/notes/wiki/Docker-Basics#start-a-new-interactive-shell-inside-a-running-container)
 
