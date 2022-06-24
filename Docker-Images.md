@@ -1,0 +1,1 @@
+`docker images` - to see a list of images
