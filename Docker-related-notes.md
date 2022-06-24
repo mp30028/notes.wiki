@@ -125,7 +125,7 @@ To inspect multiple attributes in several containers
 `docker rm my_ubuntu`
 
 To remove all containers
-`docker rm -f `docker ps -a -q`. Note `-f` flag will forces deletion of running containers. Otherwise running containers are skipped.
+`docker rm -f 'docker ps -a -q'`. Note `-f` flag will forces deletion of running containers. Otherwise running containers are skipped.
 
 ``docker ps -a -q`` will list all container IDs and it's output is used as input to the `docker rm` command
 
