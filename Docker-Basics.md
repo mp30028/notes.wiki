@@ -1,7 +1,7 @@
-#### Basic docker commands
+## Basic docker commands
 
 
-##### Start up an ubuntu container and provide an interactive shell
+### Start up an ubuntu container and provide an interactive shell
 
 `docker run -i -t --name my_ubuntu ubuntu /bin/bash`
 
@@ -17,24 +17,24 @@
 
 ---
 
-##### See a list of containers 
+### See a list of containers 
 `docker ps -a` to see a list of current containers `-a` to show all including stopped containers. `-l` to show the last container
 
 ---
 
-##### To create a container but not start it
+### To create a container but not start it
 `docker create --name my_ubuntu ubuntu`
 
 [Documentation on docker start](https://docs.docker.com/engine/reference/commandline/create/)
 
 ---
 
-##### To start a container that was created with the create command 
+### To start a container that was created with the create command 
 `docker start my_ubuntu`
 
 ---
 
-##### To create a container and attach to it afterwards
+### To create a container and attach to it afterwards
 ```
 docker create -it --name my_ubuntu ubuntu /bin/bash
 docker start my_ubuntu
@@ -43,7 +43,7 @@ docker attach my_ubuntu
 
 ---
 
-##### To run a container in detached mode
+### To run a container in detached mode
 `docker run --name hello_world -d ubuntu /bin/sh -c "while true; do echo hello world; sleep 1; done"`
 
 ![running-detached-container](https://user-images.githubusercontent.com/78896340/175133649-05520512-f42a-460b-a4df-1bcbe27b5527.png)
@@ -60,17 +60,17 @@ docker attach my_ubuntu
 
 ---
 
-##### See processes running in a container 
+### See processes running in a container 
 `docker top hello_world`
 
 ---
 
-##### To see memory, CPU, I/O etc
+### To see memory, CPU, I/O etc
 `docker stats hello_world` 
 
 ---
 
-##### Running a process inside an already running container
+### Running a process inside an already running container
 `docker exec -d hello_world rm /etc/new_hello_config` to silently run the `rm` command inside the running container hello_world
 
 `docker exec -it hello_world ls /etc` to interactively run the `ls` command inside the container
@@ -88,7 +88,7 @@ docker exec -it hello_world ls /etc
 
 ---
 
-##### Start a new interactive shell inside a running container
+### Start a new interactive shell inside a running container
 `docker exec -it hello_world /bin/bash`
 
 ![docker-exec-interactive](https://user-images.githubusercontent.com/78896340/175206196-3aa1096f-b357-4268-9b37-3a2ea7f272ea.png)
@@ -99,7 +99,7 @@ docker exec -it hello_world ls /etc
 
 ---
 
-##### Stop or Kill a daemon container <span id="Stop-or-Kill-a-daemon-container" />
+### Stop or Kill a daemon container <span id="Stop-or-Kill-a-daemon-container" />
 
 `docker stop hello_world`  sends a SIGTERM signal to the Docker container’s running process. 
 
@@ -112,14 +112,14 @@ docker exec -it hello_world ls /etc
 
 ---
 
-##### Automatic container restarts
+### Automatic container restarts
 `docker run -d --restart=always --name hello_world ubuntu /bin/sh -c "while true; do echo hello world; sleep 1; done"`
 
 `--restart` option can also be set to `--restart=on-failure` or `--restart=on-failure:n` where `n` is the max number of restart attempts
 
 ---
 
-##### Inspecting a container
+### Inspecting a container
 
 `docker inspect hello_world`
 
@@ -133,7 +133,7 @@ To inspect multiple attributes in several containers
 
 ---
 
-##### Deleting containers
+### Deleting containers
 `docker rm my_ubuntu`
 
 To remove all containers
