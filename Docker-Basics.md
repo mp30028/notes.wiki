@@ -99,7 +99,7 @@ docker exec -it hello_world ls /etc
 
 ---
 
-##### Stop or Kill a daemon container <span id="Stop or Kill a daemon container" />
+##### Stop or Kill a daemon container <span id="Stop-or-Kill-a-daemon-container" />
 
 `docker stop hello_world`  sends a SIGTERM signal to the Docker container’s running process. 
 
