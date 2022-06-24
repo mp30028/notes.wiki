@@ -13,7 +13,7 @@
 
 * [To run a container in detached mode](https://github.com/mp30028/notes/wiki/Docker-Basics#to-run-a-container-in-detached-mode)
 
-* [To see the processes running inside the container](https://github.com/mp30028/notes/wiki/Docker-Basics#to-see-the-processes-running-inside-the-container)
+* [See processes running in a container](https://github.com/mp30028/notes/wiki/Docker-Basics#see-processes-running-in-a-container)
 
 * [To see memory, CPU, I/O etc](https://github.com/mp30028/notes/wiki/Docker-Basics#to-see-memory-cpu-io-etc)
 
