@@ -1,4 +1,4 @@
-[Basic docker commands](https://github.com/mp30028/notes/wiki/Docker-Basics#basic-docker-commands)
+### Basic commands
 
 [Start up an ubuntu container and provide an interactive shell](https://github.com/mp30028/notes/wiki/Docker-Basics#start-up-an-ubuntu-container-and-provide-an-interactive-shell)
 
@@ -27,3 +27,7 @@
 [Inspecting a container](https://github.com/mp30028/notes/wiki/Docker-Basics#inspecting-a-container)
 
 [Deleting containers](https://github.com/mp30028/notes/wiki/Docker-Basics#deleting-containers)
+
+---
+
+### Docker Images
