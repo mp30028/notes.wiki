@@ -1,6 +1,7 @@
 #### Basic docker commands
 
-##### Start up an ubuntu container and provide an interactive shell <span id="Start-up-an-ubuntu-container-and-provide-an-interactive-shell">
+
+##### Start up an ubuntu container and provide an interactive shell
 
 `docker run -i -t --name my_ubuntu ubuntu /bin/bash`
 
@@ -14,19 +15,24 @@
 
 [Documentation on docker run](https://docs.docker.com/engine/reference/commandline/run/)
 
+---
+
 ##### See a list of containers 
 `docker ps -a` to see a list of current containers `-a` to show all including stopped containers. `-l` to show the last container
 
-##### Remove a container
-`docker rm my_ubuntu`
+---
 
 ##### To create a container but not start it
 `docker create --name my_ubuntu ubuntu`
 
 [Documentation on docker start](https://docs.docker.com/engine/reference/commandline/create/)
 
+---
+
 ##### To start a container that was created with the create command 
 `docker start my_ubuntu`
+
+---
 
 ##### To create a container and attach to it afterwards
 ```
@@ -34,6 +40,9 @@ docker create -it --name my_ubuntu ubuntu /bin/bash
 docker start my_ubuntu
 docker attach my_ubuntu
 ```
+
+---
+
 ##### To run a container in detached mode
 `docker run --name hello_world -d ubuntu /bin/sh -c "while true; do echo hello world; sleep 1; done"`
 
@@ -53,6 +62,8 @@ docker attach my_ubuntu
 
 ##### See processes running in a container 
 `docker top hello_world`
+
+---
 
 ##### To see memory, CPU, I/O etc
 `docker stats hello_world` 
@@ -75,7 +86,6 @@ docker exec -it hello_world ls /etc
 
 ![docker-exec](https://user-images.githubusercontent.com/78896340/175204353-52c98cc6-6e39-4ca7-afd5-16d377756158.png)
 
-
 ---
 
 ##### Start a new interactive shell inside a running container
@@ -88,6 +98,7 @@ docker exec -it hello_world ls /etc
 ![docker-exec-exit](https://user-images.githubusercontent.com/78896340/175206805-7aa60f5e-431c-47bd-af8d-4d6b502b3cfd.png)
 
 ---
+
 ##### Stop or Kill a daemon container
 
 `docker stop hello_world`  sends a SIGTERM signal to the Docker container’s running process. 
@@ -100,6 +111,7 @@ docker exec -it hello_world ls /etc
 `docker ps -n x` where the `x` flag shows the last `x` containers running or stopped
 
 ---
+
 ##### Automatic container restarts
 `docker run -d --restart=always --name hello_world ubuntu /bin/sh -c "while true; do echo hello world; sleep 1; done"`
 
