@@ -51,7 +51,7 @@ docker attach my_ubuntu
 
 ---
 
-##### To see the processes running inside the container 
+##### See processes running in a container 
 `docker top hello_world`
 
 ##### To see memory, CPU, I/O etc
