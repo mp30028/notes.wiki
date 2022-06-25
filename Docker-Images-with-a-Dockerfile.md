@@ -23,7 +23,7 @@ EXPOSE 80
 ---
 
 ### Run the image
-`docker run -d -p 8080:80 --name staticweb docker.io/mebsp/staticweb nginx -g "daemon off;"
+`docker run -d -p 8080:80 --name staticweb docker.io/mebsp/staticweb nginx -g "daemon off;"`
 
 ---
 
