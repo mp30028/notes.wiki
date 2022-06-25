@@ -30,7 +30,7 @@
 
 ---
 
-### Docker Images
+### [Docker Images](https://github.com/mp30028/notes/wiki/Docker-Images)
 
 
 [Types of Repositories](https://github.com/mp30028/notes/wiki/Docker-Images#types-of-repositories)
