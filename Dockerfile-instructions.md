@@ -41,5 +41,6 @@ invoke-webrequest -Uri 'http://localhost:8080'
 
 #### Difference with `CMD`
 
-![docker-notes-ENTRYPOINT vs CMD drawio](https://user-images.githubusercontent.com/78896340/175793772-a52c3c4d-b707-460d-a3da-526e721a274a.png)
+![docker-notes-ENTRYPOINT vs CMD drawio](https://user-images.githubusercontent.com/78896340/175793832-4e109c21-bfc1-4428-a236-9e2147f171df.png)
+
 
