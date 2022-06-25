@@ -36,4 +36,23 @@ A repository can contain multiple images each with a tag. To get a specific imag
 #### Using commit. 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;***Note:*** The recommended way to create an image is to use a **Dockerfile**
 
+1. Start a container
+`docker run -it --name my_ubuntu ubuntu /bin/bash`
+
+2. Once inside the container install the web server then `exit`
+```
+apt-get -yqq update
+apt-get -yqq install apache2
+exit
+```
+
+![docker-install-web-server](https://user-images.githubusercontent.com/78896340/175761502-cd852d0c-971b-411a-a116-2074fa3ae8c3.png)
+
+3. Finally commit the container as an image
+
+```
+docker commit my_ubuntu mebsp/apache2
+docker images mebsp/apache2
+```
+![docker-images-check](https://user-images.githubusercontent.com/78896340/175761661-dcd945bb-995f-4807-b4e4-252c2eff2c38.png)
 
