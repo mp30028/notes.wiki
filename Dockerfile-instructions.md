@@ -9,6 +9,8 @@ The `CMD` instruction can be overwritten by passing a command in `docker run`. F
 
 `docker run -i -t mebsp/staticweb /bin/bash -l`
 
+---
+
 ### Update Dockerfile to start web-server automatically
 
 ```dockerfile
