@@ -31,9 +31,8 @@ A repository can contain multiple images each with a tag. To get a specific imag
 
 `docker logout` - to logout
 
-### Building images
+### Building images using commit.
 
-#### Using commit. 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;***Note:*** The recommended way to create an image is to use a **Dockerfile**
 
 1. Start a container
