@@ -33,3 +33,28 @@ EXPOSE 80
 
 ![invoke-request](https://user-images.githubusercontent.com/78896340/175779905-b18625b3-372c-4edb-bb4a-7963d739a340.png)
 
+### Update Dockerfile to start web-server automatically
+
+```dockerfile
+FROM ubuntu
+MAINTAINER Map Ahmed "mp30028@gmail.com"
+RUN apt-get update; apt-get install -y nginx
+RUN echo 'Hi, This message is from the container' > /var/www/html/index.html
+EXPOSE 80
+CMD ["nginx", "-g", "daemon off;"]
+```
+
+![docker-notes-Page-2 drawio](https://user-images.githubusercontent.com/78896340/175792386-3c038e60-8bb1-4e17-851a-3d095d99cc09.png)
+
+
+
+Now when the container is started the web-server will start automatically
+
+``` 
+docker rm staticweb
+docker build -t="mebsp/staticweb" .
+docker run -d --name staticweb -p 8080:80 mebsp/staticweb
+invoke-webrequest -Uri 'http://localhost:8080'
+```
+
+
