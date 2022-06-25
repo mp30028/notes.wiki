@@ -28,5 +28,8 @@ EXPOSE 80
 ---
 
 ### Invoke a URI on command prompt to check the static web is running inside the container
+
+`invoke-webrequest -Uri 'http://localhost:8080'`
+
 ![invoke-request](https://user-images.githubusercontent.com/78896340/175779905-b18625b3-372c-4edb-bb4a-7963d739a340.png)
 
