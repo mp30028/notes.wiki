@@ -9,7 +9,11 @@ EXPOSE 80
 ```
 ##### Points to note
  - A ***Dockerfile*** always starts with `FROM` statement. This is the base-image
- - Each subsequent command adds a layer 
+ - Each subsequent instruction adds a layer to the image and commits it
+ - ***Run Container*** from image ==> ***Execute instruction*** which will ***Make a change*** to running container ==> ***Commit changed container*** to ***Create new image***
+ - the `RUN` instruction executes inside a shell using `/bin/sh -c <instruction>` form.
+ - To run without a shell the command can be specified in `exec` format e.g. `RUN [ "apt-get", " install", "-y", "nginx" ]`
+ - `EXPOSE` instruction tells Docker that the application in the container will use this port
 
 ---
 
