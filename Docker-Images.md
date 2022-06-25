@@ -56,3 +56,4 @@ docker images mebsp/apache2
 ```
 ![docker-images-check](https://user-images.githubusercontent.com/78896340/175761661-dcd945bb-995f-4807-b4e4-252c2eff2c38.png)
 
+To keep the update lightweight docker only commits the differences between the image the container was created from and the updated state of the container.
