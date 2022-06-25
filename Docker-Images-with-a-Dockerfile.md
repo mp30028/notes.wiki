@@ -19,3 +19,14 @@ EXPOSE 80
 
 ### Build the image from the Dockerfile
 `docker build -t="mebsp/staticweb" .` Run the build command. `-t` parameter specifies the Docker-Hub repository we want to build and save to. The `.` is the path where the Dockerfile is located.
+
+---
+
+### Run the image
+`docker run -d -p 8080:80 --name staticweb docker.io/mebsp/staticweb nginx -g "daemon off;"
+
+---
+
+### Invoke a URI on command prompt to check the static web is running inside the container
+![invoke-request](https://user-images.githubusercontent.com/78896340/175779905-b18625b3-372c-4edb-bb4a-7963d739a340.png)
+
