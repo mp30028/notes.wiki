@@ -35,4 +35,11 @@ docker run -d --name staticweb -p 8080:80 mebsp/staticweb
 invoke-webrequest -Uri 'http://localhost:8080'
 ```
 
+---
+
+### ENTRYPOINT
+
+#### Difference with `CMD`
+
+![docker-notes-ENTRYPOINT vs CMD drawio](https://user-images.githubusercontent.com/78896340/175793772-a52c3c4d-b707-460d-a3da-526e721a274a.png)
 
