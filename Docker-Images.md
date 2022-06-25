@@ -33,5 +33,7 @@ A repository can contain multiple images each with a tag. To get a specific imag
 
 ### Building images
 
+#### Using commit. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;***Note:*** The recommended way to create an image is to use a **Dockerfile**
 
 
