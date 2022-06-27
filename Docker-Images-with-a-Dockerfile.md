@@ -34,3 +34,6 @@ EXPOSE 80
 ![invoke-request](https://user-images.githubusercontent.com/78896340/175779905-b18625b3-372c-4edb-bb4a-7963d739a340.png)
 
 ### [Update Dockerfile to start web-server automatically](https://github.com/mp30028/notes/wiki/Dockerfile-instructions#update-dockerfile-to-start-web-server-automatically)
+
+
+[Examples of creating images with a Dockerfile](https://github.com/mp30028/notes/blob/main/dockerised-addressbook/notes/dockerised-addressbook-notes.md)
