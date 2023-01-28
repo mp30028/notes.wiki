@@ -1,0 +1,1 @@
+[[Can't execute jar- file: "no main manifest attribute"](https://www.baeldung.com/spring-boot-fix-the-no-main-manifest-attribute)
