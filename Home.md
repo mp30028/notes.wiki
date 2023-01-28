@@ -4,3 +4,4 @@
 4. [Current Stuff - chatapp](https://github.com/mp30028/notes/wiki/chatapp)
 5. [Searching on GitHub](https://docs.github.com/en/search-github)
 6. [Reactive Programming](https://github.com/mp30028/notes/blob/main/docs/reactive-programming.md)
+7. [Fixes for issues encountered](https://github.com/mp30028/notes/wiki/Fixes)
