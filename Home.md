@@ -12,3 +12,5 @@
 to remove a directory `rmdir`
 
 `pwd` --> /root
+
+installing unzip `apt install unzip`
