@@ -8,3 +8,7 @@
 
 ---
 `scp /path/to/source <uname>@<server>:/path/to/dest`
+
+to remove a directory `rmdir`
+
+`pwd` --> /root
