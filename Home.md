@@ -22,5 +22,6 @@ installing unzip `apt install unzip`
 3. Check everything is ok. Check the images `docker images`. Check the containers `docker ps -a`
 4. Remove a container `docker rm  docked-chatapp`
 5. Create and start the container with an interactive shell `docker run -it --name docked-chatapp openjdk:18 bash`
-6. Remove a local image `docker rmi openjdk:latest`
+6. To create and start with folder mounted by the container add the `-v G:\path\to\scripts:/usr/scripts` option to the above command. `docker run -it --rm --name docked-chatapp -v G:\path\to\scripts:/usr/scripts openjdk:18 bash
+7. Remove a local image `docker rmi openjdk:latest` 
 
