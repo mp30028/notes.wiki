@@ -31,3 +31,8 @@
 15. check the image is there
 
 16. Create a new container from image just created `docker run -p 80:80 -p 8080:8080 -p 33060:3306 --name lamp-container-2 -it --entrypoint bash lamp-interim-mysql-php`
+
+17. check that everything is work `http://localhost`. The default web page should show.
+
+18. exit and stop the container and commit it `docker commit lamp-container-2 lamp-base`
+
