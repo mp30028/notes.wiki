@@ -15,3 +15,5 @@
 7. You should now be able to start an interactive mysql console type `mysql` and you should see the <i>mysql></i> prompt.
 
 8. Once MySql has been installed and setup commit the image. `docker commit 348716f4b809 lamp-interim-mysql`
+
+9. Check the image has been created `docker images`
