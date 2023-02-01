@@ -13,3 +13,5 @@
 6. You may get an error `[su: warning: cannot change directory to /nonexistent: No such file or directory]`. In this case stop the service and run `usermod -d /var/lib/mysql/ mysql`. This command changes the home directory of the mysql user.
 
 7. You should now be able to start an interactive mysql console type `mysql` and you should see the <i>mysql></i> prompt.
+
+8. Once MySql has been installed and setup commit the image. `docker commit 348716f4b809 lamp-interim-mysql`
