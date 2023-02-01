@@ -36,3 +36,4 @@
 
 18. exit and stop the container and commit it `docker commit lamp-container-2 lamp-base`
 
+19. The base image on docker-hub `docker pull mp30028/lampbase:latest`
