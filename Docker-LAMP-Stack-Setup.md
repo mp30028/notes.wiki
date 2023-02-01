@@ -17,3 +17,7 @@
 8. Once MySql has been installed and setup commit the image. `docker commit 348716f4b809 lamp-interim-mysql`
 
 9. Check the image has been created `docker images`
+
+10. Now install php and apache webserver `apt install php libapache2-mod-php`
+
+11. start the web-server `service apache2 start`
