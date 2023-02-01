@@ -23,3 +23,11 @@
 11. start the web-server `service apache2 start`
 
 12. check the status `service --status-all`
+
+13. exit and stop the container
+
+14. commit the container as a local image `docker commit lamp-container lamp-interim-mysql-php`
+
+15. check the image is there
+
+16. Create a new container from image just created `docker run -p 80:80 -p 8080:8080 -p 33060:3306 --name lamp-container-2 -it --entrypoint bash lamp-interim-mysql-php`
