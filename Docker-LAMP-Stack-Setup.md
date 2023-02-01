@@ -21,3 +21,5 @@
 10. Now install php and apache webserver `apt install php libapache2-mod-php`
 
 11. start the web-server `service apache2 start`
+
+12. check the status `service --status-all`
