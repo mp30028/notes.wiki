@@ -8,4 +8,6 @@
 
 4. Install MySql `apt install mysql-server`
 
-5. Start up MySql `systemctl start mysql.service`
+5. Start up MySql `service mysql start`. NB to stop run `service mysql stop`. Note if we were running outside a docker container we would start MySql with `systemctl start mysql.service`
+
+6. You may get an error `[su: warning: cannot change directory to /nonexistent: No such file or directory]`. In this case stop the service and run `usermod -d /var/lib/mysql/ mysql`. This command changes the home directory of the mysql user.
