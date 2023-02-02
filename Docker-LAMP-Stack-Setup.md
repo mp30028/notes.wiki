@@ -37,3 +37,6 @@
 18. exit and stop the container and commit it `docker commit lamp-container-2 lamp-base`
 
 19. The base image on docker-hub `docker pull mp30028/lampbase:latest`
+
+#### Creating and starting the container from the mp30028/lampbase image
+20. `docker run --name lamp-server --volume=G:\dev\seedsio-projects\seedsio\simple-data:/simple-data -p 3333:3306 -p 80:80 -p 8080:8080 -it --entrypoint bash -d mp30028/lampbase:latest`
