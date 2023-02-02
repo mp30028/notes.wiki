@@ -5,7 +5,7 @@
 5. [Searching on GitHub](https://docs.github.com/en/search-github)
 6. [Reactive Programming](https://github.com/mp30028/notes/blob/main/docs/reactive-programming.md)
 7. [Fixes for issues encountered](https://github.com/mp30028/notes/wiki/Fixes)
-8. [LAMP setup in Docker](https://github.com/mp30028/notes/wiki/Docker-LAMP-Stack-Setup.md)
+8. [LAMP setup in Docker](https://github.com/mp30028/notes/wiki/LAMPStackSetup)
 ---
 `scp /path/to/source <uname>@<server>:/path/to/dest`
 
