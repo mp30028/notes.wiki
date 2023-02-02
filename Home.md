@@ -1,4 +1,4 @@
-1. [Plans](https://github.com/mp30028/notes/wiki/plans/Layout.md)
+1. [Plans](https://github.com/mp30028/notes/wiki/plans.Layout)
 2. [Docker Notes](https://github.com/mp30028/notes/wiki/Docker-Notes)
 3. [Basic Unix](https://github.com/mp30028/notes/wiki/Basic-Unix)
 4. [Current Stuff - chatapp](https://github.com/mp30028/notes/wiki/chatapp)
