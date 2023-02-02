@@ -39,4 +39,4 @@
 19. The base image on docker-hub `docker pull mp30028/lampbase:latest`
 
 #### Creating and starting the container from the mp30028/lampbase image
-20. `docker run --name lamp-server --volume=G:\dev\seedsio-projects\seedsio\simple-data:/simple-data -p 3333:3306 -p 80:80 -p 8080:8080 -it --entrypoint bash -d mp30028/lampbase:latest`
+20. ` docker run --name lamp-server --volume=G:\dev\seedsio-projects\seedsio\www-html:/var/www/html -v G:\dev\seedsio-projects\seedsio\shared:/shared -p 3333:3306 -p 80:80 -it --entrypoint bash -d mp30028/lampbase:latest`
