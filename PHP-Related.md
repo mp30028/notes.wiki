@@ -1,1 +1,2 @@
+1. Setup the LAMP Stack in Docker. [See this for more details]()
 `docker run --name lamp-server --volume=G:\dev\seedsio-projects\seedsio:/var/www/html -v G:\dev\seedsio-projects\seedsio\shared:/shared -p 3333:3306 -p 80:80 -it --entrypoint bash -d mp30028/lampbase:latest`
