@@ -11,3 +11,5 @@
 * Create the user `CREATE USER 'newuser' IDENTIFIED BY 'thepassword';`
 * Give permissions to the user `GRANT ALL PRIVILEGES ON *.* TO 'newuser';`
 * Exit from MySql Client and test the user `mysql -u newuser -pthepassword -h localhost thedatabase --port=3306 --protocol=TCP --host=localhost`
+
+4. PHP logs for Apache2 web server can be found at `/var/log/apache2`
