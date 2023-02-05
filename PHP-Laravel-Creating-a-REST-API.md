@@ -12,4 +12,5 @@ Build an API with CRUD functions to manage and access data in a MySql database c
 3. Update the App to be able to connect to the MySql Server
 
 4. Create the **Model** `php artisan make:model Person --migration`
-![laravel make model](https://user-images.githubusercontent.com/78896340/216815734-a1cac601-fe07-4b8f-81ee-1dbc162c0ded.png)
+
+![laravel make model](https://user-images.githubusercontent.com/78896340/216815901-c7865bd0-71de-4bc0-b2bd-7dde1a057c28.png)
