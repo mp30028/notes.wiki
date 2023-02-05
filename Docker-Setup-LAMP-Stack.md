@@ -42,14 +42,13 @@
 20. ` docker run --name lamp-server --volume=G:\dev\seedsio-projects\seedsio\www-html:/var/www/html -v G:\dev\seedsio-projects\seedsio\shared:/shared -p 3333:3306 -p 80:80 -it --entrypoint bash -d mp30028/lampbase:latest`
 
 #### Priming the database
-```
-a) create database addressbook;
 
-b) mysql addressbook < /shared/create_adressbook_db.sql
+21. `create database addressbook;`
 
-c) CREATE USER 'addrbkuser' IDENTIFIED BY 'addrbkuser';
+22. `mysql addressbook < /shared/create_adressbook_db.sql`
 
-d) GRANT ALL PRIVILEGES ON *.* TO 'addrbkuser';
+23. `CREATE USER 'addrbkuser' IDENTIFIED BY 'addrbkuser';`
 
-e) mysql -u addrbkuser -paddrbkuser -h localhost addressbook --port=3306 --protocol=TCP --host=localhost
-```
+24) `GRANT ALL PRIVILEGES ON *.* TO 'addrbkuser';`
+
+25 Try out the newly created account `mysql -u addrbkuser -paddrbkuser -h localhost addressbook --port=3306 --protocol=TCP --host=localhost`
