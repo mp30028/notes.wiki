@@ -4,3 +4,9 @@
 
 3. Laravel caches everything. So sometimes it's necessary to clear out the cache with `php artisan cache:clear` or to clear routes `php artisan route:clear`. [See this](https://tinkerwell.app/blog/laravel-caches-and-all-ways-to-clear-them) for more details on this. 
 
+4. Adding new routes to web.php did not work. So had to enable the apache2 re-write module with `a2enmod rewrite`
+
+5. After enabling the re-write module made a change to `/etc/apache2/apache2.conf`
+
+
+![apache2_conf_change](https://user-images.githubusercontent.com/78896340/216940585-e835fefb-acb9-4dbc-8757-bc45749790bf.png)
