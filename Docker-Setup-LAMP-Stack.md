@@ -52,3 +52,5 @@
 24) `GRANT ALL PRIVILEGES ON *.* TO 'addrbkuser';`
 
 25 Try out the newly created account `mysql -u addrbkuser -paddrbkuser -h localhost addressbook --port=3306 --protocol=TCP --host=localhost`
+
+26. Install MySqli on server where the application runs `apt-get update` followed by `apt-get install php-mysql`
