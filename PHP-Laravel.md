@@ -8,5 +8,6 @@
 
 5. After enabling the re-write module made a change to `/etc/apache2/apache2.conf`
 
-
 ![apache2_conf_change](https://user-images.githubusercontent.com/78896340/216940585-e835fefb-acb9-4dbc-8757-bc45749790bf.png)
+
+6. The new route can be accessed via [this url](http://localhost/php-laravel/public/tryagain)
