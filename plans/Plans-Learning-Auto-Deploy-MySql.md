@@ -1,0 +1,1 @@
+![Auto Deploy MySql](https://github.com/mp30028/notes/wiki/blob/main/diagramming/learning_plan.drawio.svg)
