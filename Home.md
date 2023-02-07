@@ -9,14 +9,3 @@
 9. [PHP Related](https://github.com/mp30028/notes/wiki/PHP)
 
 
----
-`scp /path/to/source <uname>@<server>:/path/to/dest`
-
-to remove a directory `rmdir`
-
-`pwd` --> /root
-
-installing unzip `apt install unzip`
-
-
-
