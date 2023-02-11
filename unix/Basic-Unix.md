@@ -16,3 +16,10 @@ to remove a directory `rmdir`
 `pwd` --> /root
 
 installing unzip `apt install unzip`
+
+---
+Create a user `sudo useradd -m -r gitwfuser`
+
+Setup a password for the usr `sudo passwd username`
+
+
