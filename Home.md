@@ -7,4 +7,5 @@
 7. [Fixes for issues encountered](https://github.com/mp30028/notes/wiki/Fixes)
 8. [PHP](https://github.com/mp30028/notes/wiki/PHP)
 9. [CURL for FTP and SFTP](https://github.com/mp30028/notes/wiki/CURL)
+10 [Parsing JSON with jq](https://github.com/mp30028/notes/wiki/jq)
 
