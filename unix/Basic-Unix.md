@@ -22,4 +22,4 @@ Create a user `sudo useradd -m -r gitwfuser`
 
 Setup a password for the usr `sudo passwd username`
 
-
+[See this for more info](https://www.linuxfoundation.org/blog/blog/classic-sysadmin-understanding-linux-file-permissions)
