@@ -18,8 +18,16 @@ to remove a directory `rmdir`
 installing unzip `apt install unzip`
 
 ---
-Create a user `sudo useradd -m -r gitwfuser`
+### How to Create Users in Linux (useradd Command)
 
-Setup a password for the usr `sudo passwd username`
+#### Create a user 
+`sudo useradd -m -r gitwfuser`
 
-[See this for more info](https://www.linuxfoundation.org/blog/blog/classic-sysadmin-understanding-linux-file-permissions)
+
+#### Setup a password for the user 
+`sudo passwd username`
+
+#### Web resources and examples
+[See this for more info on useradd command](https://linuxize.com/post/how-to-create-users-in-linux-using-the-useradd-command)
+
+[See this for more info on permissions](https://www.linuxfoundation.org/blog/blog/classic-sysadmin-understanding-linux-file-permissions)
