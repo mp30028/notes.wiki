@@ -34,3 +34,6 @@ installing unzip `apt install unzip`
 [See this for more info on useradd command](https://linuxize.com/post/how-to-create-users-in-linux-using-the-useradd-command)
 
 [See this for more info on permissions](https://www.linuxfoundation.org/blog/blog/classic-sysadmin-understanding-linux-file-permissions)
+
+
+[See this on ](https://arc.ucar.edu/knowledge_base/68878469)
