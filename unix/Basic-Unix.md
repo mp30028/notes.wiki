@@ -27,6 +27,9 @@ installing unzip `apt install unzip`
 #### Setup a password for the user 
 `sudo passwd username`
 
+#### Change permissions recursively
+`chmod -R 557 /installed-apps`
+
 #### Web resources and examples
 [See this for more info on useradd command](https://linuxize.com/post/how-to-create-users-in-linux-using-the-useradd-command)
 
