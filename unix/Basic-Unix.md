@@ -37,3 +37,7 @@ installing unzip `apt install unzip`
 
 
 [See this on ](https://arc.ucar.edu/knowledge_base/68878469)
+
+---
+![image](https://user-images.githubusercontent.com/78896340/219867242-fe7ceb1e-f5a8-42c2-bed7-f454be778769.png)
+
