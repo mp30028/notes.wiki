@@ -2,7 +2,7 @@
 
 ---
 
-**Issue**: _Couldn't start docker on Ubuntu-WSL.
+**Issue**: _Couldn't start docker on Ubuntu-WSL_.
 
 ![ubuntu-issue-starting-docker](https://user-images.githubusercontent.com/78896340/219851652-1cd8c631-48c9-4f36-aa5c-30a1b6a92231.png)
 
@@ -19,7 +19,8 @@
 
 ![wsl-ubuntu-switch-to-wsl2](https://user-images.githubusercontent.com/78896340/219851424-c81a9abb-e5bc-409a-8a09-2265e5bd227c.png)
 
-![WindowsTerminal_616vFWJmj6](https://user-images.githubusercontent.com/78896340/219851530-1494bf08-2873-4f2a-9d8b-06ba5144762a.png)
+
+![WindowsTerminal_616vFWJmj6](https://user-images.githubusercontent.com/78896340/219851777-98fe8188-f2bc-42b6-b04c-48d30ba65848.png)
 
 
 ---
