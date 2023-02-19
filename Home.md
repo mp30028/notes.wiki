@@ -9,4 +9,5 @@
 9. [CURL for FTP and SFTP](https://github.com/mp30028/notes/wiki/CURL)
 10. [Parsing JSON with jq](https://github.com/mp30028/notes/wiki/jq)
 11. [MySql user management](https://www.prisma.io/dataguide/mysql/authentication-and-authorization/privilege-management#:~:text=If%20the%20user%20account%20you,privileges%20of%20the%20provided%20account.)
+12. [SCP files](https://github.com/mp30028/notes/wiki/scp)
 
