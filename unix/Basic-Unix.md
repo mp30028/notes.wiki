@@ -49,3 +49,7 @@ killing a running jar which has 'persons-api' in its name `jps | grep "persons-a
 ---
 
 [A very useful way to cut lines](https://linuxize.com/post/linux-cut-command/#view-10-most-frequently-used-commands)
+
+---
+
+Find a running process `ps -ef | grep java`
