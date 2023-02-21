@@ -41,3 +41,5 @@ installing unzip `apt install unzip`
 ---
 ![image](https://user-images.githubusercontent.com/78896340/219867242-fe7ceb1e-f5a8-42c2-bed7-f454be778769.png)
 
+---
+killing a running jar which has 'persons-api' in its name `jps | grep "persons-api" | cut -d " " -f 1 | xargs kill -s SIGINT 2> /dev/null`
