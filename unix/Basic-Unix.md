@@ -39,7 +39,13 @@ installing unzip `apt install unzip`
 [See this on ](https://arc.ucar.edu/knowledge_base/68878469)
 
 ---
+
 ![image](https://user-images.githubusercontent.com/78896340/219867242-fe7ceb1e-f5a8-42c2-bed7-f454be778769.png)
 
 ---
+
 killing a running jar which has 'persons-api' in its name `jps | grep "persons-api" | cut -d " " -f 1 | xargs kill -s SIGINT 2> /dev/null`
+
+---
+
+[A very useful way to cut lines](https://linuxize.com/post/linux-cut-command/#view-10-most-frequently-used-commands)
