@@ -103,5 +103,6 @@ server.ssl.key-store=/installed-apps/my_certs_folder/mycert.p12
 server.ssl.key-store-password=*********
 server.ssl.key-store-type=PKCS12
 ```
+**IMPORTANT** For security reasons, avoid committing the `application.properties` file with `server.ssl.*` property values to GitHub. Consider creating environment variables and referencing them in the `application.properties` instead.
 
 9. You should not have to make any other changes and should be able to run the application as usual. Once the application is running you should be able to access with both **http** and **https**. If you want to disable **http** you will need to make some code changes for a spring boot application.
