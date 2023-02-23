@@ -12,4 +12,4 @@
 12. [SCP files](https://github.com/mp30028/notes/wiki/scp)
 13. [Accessing WSL Ubuntu filesystem from windows](https://github.com/mp30028/notes/wiki/wsl)
 14. [Setting up SSL and https](https://github.com/mp30028/notes/wiki/ssl)
-15. [Finding files on Linux]((https://github.com/mp30028/notes/wiki/find)
+15. [Finding files on Linux](https://github.com/mp30028/notes/wiki/find)
