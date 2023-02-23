@@ -73,6 +73,7 @@ Certificate is saved at: /etc/letsencrypt/live/my-domain/fullchain.pem
 Key is saved at:         /etc/letsencrypt/live/my-domain/privkey.pem
 ```
 
+### Convert the certificates to a format that Java applications can use
 7. Convert certificate and private key to PKCS#12 format. **Certbot** has got the private key and certificate but they are in PEM format, which can not be used by a Java Program.
 
 a) Start by making a folder to which the application can access easily and `cd` into it.
@@ -91,6 +92,9 @@ Create one and make a note of it. It will be needed when configuring the java ap
 If everything went right you should now have the **mycert.p12** (or whatever filename you provided to the `-out` parameter in the command) file in your folder
 
 `>>># ls` should show the `mycert.p12` file
+
+
+### Configure the Java Application to use SSL
 
 8. Update the application.properties file by adding the following. For the `server.ssl.key-store-password` add the **export password** you noted earlier
 
