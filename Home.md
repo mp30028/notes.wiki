@@ -11,4 +11,5 @@
 11. [MySql user management](https://www.prisma.io/dataguide/mysql/authentication-and-authorization/privilege-management#:~:text=If%20the%20user%20account%20you,privileges%20of%20the%20provided%20account.)
 12. [SCP files](https://github.com/mp30028/notes/wiki/scp)
 13. [Accessing WSL Ubuntu filesystem from windows](https://github.com/mp30028/notes/wiki/wsl)
-
+14. [Setting up SSL and https](https://github.com/mp30028/notes/wiki/ssl)
+15. [Finding files on Linux]((https://github.com/mp30028/notes/wiki/find)
