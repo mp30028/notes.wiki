@@ -14,3 +14,4 @@
 14. [Setting up SSL and https](https://github.com/mp30028/notes/wiki/ssl)
 15. [Finding files on Linux](https://github.com/mp30028/notes/wiki/find)
 16. [Unix Permissions](https://github.com/mp30028/notes/wiki/Unix-permissions)
+17. [Symlinks](https://github.com/mp30028/notes/wiki/Symbolic-Links)
